@@ -1,0 +1,11 @@
+HouseID,Address,City,State,ZipCode,Price,Bedrooms,Bathrooms,SizeSqFt,YearBuilt,HasGarage,LotSize,DateSold,Location,Type
+1,123 Maple St,Springfield,IL,62704,250000,3,2,1800,1995,True,0.25,2023-06-15,Downtown,Single Family
+2,456 Oak Ave,Springfield,IL,62704,320000,4,3,2200,2005,True,0.30,2023-07-10,Uptown,Single Family
+3,789 Pine Rd,lincoln,NE,68508,185000,3,2,1500,1980,False,0.20,2023-05-20,Suburb,Townhouse
+4,135 Birch Ln,Lincoln,NE,68508,275000,4,2.5,2100,2010,True,0.35,2023-08-01,Downtown,Condo
+5,246 Cedar Ct,Lincoln,NY,12203,310000,3,2,1750,2000,True,0.28,2023-04-30,Uptown,Single Family
+6,357 Elm St,Denver,NY,12203,190000,2,1,1300,1975,False,0.15,2023-07-05,Suburb,Townhouse
+7,468 Walnut Blvd,Denver,CO,80203,450000,5,4,3000,2015,True,0.40,2023-06-25,Downtown,Single Family
+8,579 Chestnut Dr,Denver,CO,80203,400000,4,3,2500,2012,True,0.32,2023-08-12,Uptown,Condo
+9,680 Poplar St,Denver ,TX,78701,350000,3,2,2000,1998,False,0.22,2023-05-15,Suburb,Townhouse
+10,791 Spruce Ave,Austin,TX,78701,375000,4,2.5,2300,2003,True,0.29,2023-07-20,Downtown,Single Family
